@@ -2,8 +2,11 @@
 
 ## Environments  
 
-You should modify [username] and [env_name] in environment.yaml, then  
-> $ conda env create --file environment.yaml  
+Create and activate a Conda environment with Python 3.8, then install the required dependencies:
+
+> $ conda create -n drke python=3.8 -y
+>  $ conda activate drke
+>  $ pip install -r requirements.txt
 
 ## Baselines  
 [TENT 🔗](https://arxiv.org/abs/2006.10726) (ICLR 2021)  
